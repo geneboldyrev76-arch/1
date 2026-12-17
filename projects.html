@@ -45,4 +45,254 @@
   .project-meta span{display:flex;align-items:center;gap:4px}
   .project-link{color:var(--accent);font-weight:600;font-size:14px;display:inline-flex;align-items:center;gap:6px;transition:gap .2s}
   .project-link:hover{gap:10px}
-  .cta{background:linear-gradient(135deg,var(--navy) 0%,var(--navy-light) 100%);color:#fff;text-align
+  .cta{background:linear-gradient(135deg,var(--navy) 0%,var(--navy-light) 100%);color:#fff;text-align:center}
+  .cta h2{font-size:36px;font-weight:800;margin-bottom:16px}
+  .cta p{font-size:18px;opacity:.85;margin-bottom:32px;max-width:600px;margin-left:auto;margin-right:auto}
+  .cta .btn-outline{background:transparent;border:2px solid #fff;color:#fff}.cta .btn-outline:hover{background:#fff;color:var(--navy)}
+  footer{background:var(--navy);color:rgba(255,255,255,.7);padding:50px 0 30px}
+  .footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px;margin-bottom:40px}
+  .footer-logo{color:#fff;font-size:18px;font-weight:800;margin-bottom:14px}
+  .footer-col h4{color:#fff;font-size:15px;margin-bottom:16px;text-transform:uppercase;letter-spacing:1px}
+  .footer-col ul{list-style:none}.footer-col li{margin-bottom:10px}.footer-col a:hover{color:var(--accent)}
+  .footer-bottom{padding-top:24px;border-top:1px solid rgba(255,255,255,.1);text-align:center;font-size:14px}
+  @media(max-width:900px){
+    .page-header h1{font-size:32px}.projects-grid{grid-template-columns:1fr}.category-title h2{font-size:22px}
+    .menu{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;padding:20px;gap:16px;box-shadow:var(--shadow)}
+    .menu.open{display:flex}.burger{display:flex}.footer-grid{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+
+<div class="top-bar">
+  <div class="container">
+    <span>📍 ЛНР, 291057, г. Луганск, кв. Солнечный, д. 22а</span>
+    <div>
+      <a href="tel:+79591223273">📞 +7 (959) 122-32-73</a> &nbsp;|&nbsp;
+      <a href="viber://chat?number=%2B79591223273">📱 Viber</a>
+    </div>
+  </div>
+</div>
+
+<header>
+  <div class="container nav">
+    <a href="index.html" class="logo">
+      <div class="logo-icon">🚂</div>
+      <div class="logo-text">ОКБ «Транспортёр»<small>Конструкторское бюро</small></div>
+    </a>
+    <ul class="menu" id="menu">
+      <li><a href="index.html">Главная</a></li>
+      <li><a href="projects.html">Проекты</a></li>
+      <li><a href="patents.html">Патенты</a></li>
+      <li><a href="jobs.html">Карьера</a></li>
+      <li><a href="news.html">Новости</a></li>
+      <li><a href="contacts.html">Контакты</a></li>
+    </ul>
+    <a href="contacts.html" class="btn btn-primary">Связаться</a>
+    <button class="burger" onclick="document.getElementById('menu').classList.toggle('open')">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="page-header">
+  <div class="container">
+    <h1>Наши проекты</h1>
+    <p>Реализованные разработки конструкторского бюро</p>
+    <div class="breadcrumb">
+      <a href="index.html">Главная</a> → Проекты
+    </div>
+  </div>
+</div>
+
+<!-- РАЗМЕЩЕНИЕ И КРЕПЛЕНИЕ ГРУЗОВ -->
+<section id="carrier-p">
+  <div class="container">
+    <div class="category-title">
+      <div class="category-icon">🚛</div>
+      <div>
+        <h2>Размещение и крепление грузов</h2>
+        <p>Специальные транспортёры для перевозки сверхтяжёлого оборудования</p>
+      </div>
+    </div>
+
+    <div class="projects-grid">
+
+      <a href="TR.04.html" class="project-card">
+        <div class="project-image">🏗️</div>
+        <div class="project-body">
+          <span class="project-tag">ТР.04</span>
+          <h3>Рама-площадка</h3>
+          <p>Рама-площадка для перевозки крупногабаритных и тяжеловесных грузов массой до 200 т.</p>
+          <div class="project-meta"><span>⚖️ до 200 т</span><span>📏 14760 мм</span></div>
+          <span class="project-link">Подробнее →</span>
+        </div>
+      </a>
+
+      <a href="TR.08.html" class="project-card">
+        <div class="project-image">⚙️</div>
+        <div class="project-body">
+          <span class="project-tag">ТР.08</span>
+          <h3>Груз 230 т (16-осная секция)</h3>
+          <p>Размещение и крепление груза массой 230 т на 16-осной секции транспортера сцепного типа модели 14-138.</p>
+          <div class="project-meta"><span>⚖️ 230 т</span><span>🚂 14-138</span></div>
+          <span class="project-link">Подробнее →</span>
+        </div>
+      </a>
+
+      <a href="TR.09.html" class="project-card">
+        <div class="project-image">🏭</div>
+        <div class="project-body">
+          <span class="project-tag">ТР.09</span>
+          <h3>Ректификационная колонна 6D410</h3>
+          <p>Размещение и крепление ректификационной колонны массой 80 т на транспортере модели 14-Т201.</p>
+          <div class="project-meta"><span>⚖️ 80 т</span><span>🚂 14-Т201</span></div>
+          <span class="project-link">Подробнее →</span>
+        </div>
+      </a>
+
+      <a href="TR.10.html" class="project-card">
+        <div class="project-image">🔥</div>
+        <div class="project-body">
+          <span class="project-tag">ТР.10</span>
+          <h3>Теплорекуперирующий парогенератор</h3>
+          <p>Размещение и крепление парогенератора 2556-DGC-G61101 массой 201 т на транспортере модели 14-6049.</p>
+          <div class="project-meta"><span>⚖️ 201 т</span><span>🚂 14-6049</span></div>
+          <span class="project-link">Подробнее →</span>
+        </div>
+      </a>
+
+      <a href="TR.11.html" class="project-card">
+        <div class="project-image">🔧</div>
+        <div class="project-body">
+          <span class="project-tag">ТР.11</span>
+          <h3>Турбина 9FB</h3>
+          <p>Размещение и крепление турбины 9FB массой 302 т на сочленённом транспортёре модели 14-Т003.</p>
+          <div class="project-meta"><span>⚖️ 302 т</span><span>📏 14-Т003</span></div>
+          <span class="project-link">Подробнее →</span>
+        </div>
+      </a>
+
+      <a href="TR.12.html" class="project-card">
+        <div class="project-image">⚡</div>
+        <div class="project-body">
+          <span class="project-tag">ТР.12</span>
+          <h3>Генератор GE 450H</h3>
+          <p>Размещение и крепление генератора GE 450H массой 279 т на сочленённом транспортёре модели 14-Т003.</p>
+          <div class="project-meta"><span>⚖️ 279 т</span><span>📏 14-Т003</span></div>
+          <span class="project-link">Подробнее →</span>
+        </div>
+      </a>
+
+      <a href="TR.24.html" class="project-card">
+        <div class="project-image">🔧</div>
+        <div class="project-body">
+          <span class="project-tag">ТР.24</span>
+          <h3>Турбина GT13E2</h3>
+          <p>Размещение и крепление турбины GT13E2 массой 302 т на сочленённом транспортёре модели 14-Т003.</p>
+          <div class="project-meta"><span>⚖️ 302 т</span><span>📏 14-Т003</span></div>
+          <span class="project-link">Подробнее →</span>
+        </div>
+      </a>
+
+      <a href="TR.25.html" class="project-card">
+        <div class="project-image">⚡</div>
+        <div class="project-body">
+          <span class="project-tag">ТР.25</span>
+          <h3>Генератор</h3>
+          <p>Размещение и крепление генератора массой 230 т на сочленённом транспортёре модели 14-Т003.</p>
+          <div class="project-meta"><span>⚖️ 230 т</span><span>📏 14-Т003</span></div>
+          <span class="project-link">Подробнее →</span>
+        </div>
+      </a>
+
+    </div>
+
+    <!-- СРЕДСТВА КРЕПЛЕНИЯ -->
+    <div class="category-title">
+      <div class="category-icon">🔩</div>
+      <div>
+        <h2>Многооборотные средства крепления</h2>
+        <p>Крепёжные устройства многоразового использования</p>
+      </div>
+    </div>
+
+    <div class="projects-grid">
+      <a href="TR.26.html" class="project-card">
+        <div class="project-image">🪟</div>
+        <div class="project-body">
+          <span class="project-tag">ТР.26</span>
+          <h3>Крепление листового стекла</h3>
+          <p>Многооборотное средство крепления блоков крупногабаритного листового стекла (3–12 мм) на универсальной платформе.</p>
+          <div class="project-meta"><span>📏 до 3210×6000 мм</span><span>🚂 платформа 70 т</span></div>
+          <span class="project-link">Подробнее →</span>
+        </div>
+      </a>
+    </div>
+
+    <!-- ГРУЗОВЫЕ ВАГОНЫ -->
+    <div class="category-title" id="carrier-v">
+      <div class="category-icon">🚃</div>
+      <div>
+        <h2>Грузовые вагоны</h2>
+        <p>Вагоны общесетевого и промышленного назначения</p>
+      </div>
+    </div>
+
+    <div class="projects-grid">
+      <a href="carrier-12-9046.html" class="project-card">
+        <div class="project-image">🚃</div>
+        <div class="project-body">
+          <span class="project-tag">Вагон</span>
+          <h3>Полувагон модель 12-9046</h3>
+          <p>Полувагон для общесетевого использования. Перевозка насыпных, навалочных, штабельных и штучных грузов.</p>
+          <div class="project-meta"><span>⚖️ 70 т</span><span>📦 85 м³</span><span>🏎️ 120 км/ч</span></div>
+          <span class="project-link">Подробнее →</span>
+        </div>
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<section class="cta">
+  <div class="container">
+    <h2>Нужно аналогичное решение?</h2>
+    <p>Разработаем специальный транспортёр или крепление под вашу задачу</p>
+    <a href="contacts.html" class="btn btn-outline">Обсудить проект →</a>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">🚂 ОКБ «Транспортёр»</div>
+        <p style="font-size:14px;max-width:400px">Специализированное конструкторское бюро по железнодорожным транспортёрам. Проектирование специальных транспортных средств для перевозки крупногабаритных и сверхтяжёлых грузов.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Навигация</h4>
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="projects.html">Проекты</a></li>
+          <li><a href="patents.html">Патенты</a></li>
+          <li><a href="jobs.html">Карьера</a></li>
+          <li><a href="news.html">Новости</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Контакты</h4>
+        <ul>
+          <li>ЛНР, 291057, г. Луганск, кв. Солнечный, 22а</li>
+          <li><a href="tel:+79591223273">+7 (959) 122-32-73</a></li>
+          <li><a href="mailto:okbtransporter@yandex.ru">okbtransporter@yandex.ru</a></li>
+          <li><a href="contacts.html">Как нас найти</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 ООО «ОКБ "Транспортёр"». Все права защищены.</div>
+  </div>
+</footer>
+
+</body>
+</html>
