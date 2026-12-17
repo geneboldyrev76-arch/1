@@ -1,193 +1,176 @@
 <!DOCTYPE html>
 <html lang="ru">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Вагон-самосвал 34-9023 — ООО «ОКБ "Транспортёр"»</title>
-<meta name="description" content="Вагон-самосвал модель 34-9023 для перевозки горной массы. Грузоподъёмность 150 т, объём 60 м³.">
-<style>
-  :root{--navy:#0f2744;--navy-light:#1e3a5f;--accent:#ff6b35;--accent-dark:#e55a2b;--text:#1a1a1a;--muted:#5a6775;--bg:#ffffff;--soft:#f4f6f9;--border:#e2e8f0;--radius:10px;--shadow:0 8px 24px rgba(15,39,68,.08);}
-  *{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
-  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:var(--text);line-height:1.6;background:var(--bg)}
-  .container{max-width:1200px;margin:0 auto;padding:0 20px}a{color:inherit;text-decoration:none}
-  header{position:sticky;top:0;background:#fff;z-index:100;border-bottom:1px solid var(--border);box-shadow:0 2px 8px rgba(0,0,0,.04)}
-  .top-bar{background:var(--navy);color:#fff;font-size:14px;padding:8px 0}
-  .top-bar .container{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
-  .top-bar a{color:#fff;opacity:.9}
-  .nav{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
-  .logo{display:flex;align-items:center;gap:12px;font-weight:800;font-size:18px;color:var(--navy)}
-  .logo-icon{width:44px;height:44px;background:var(--navy);border-radius:8px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:22px}
-  .logo-text small{display:block;font-size:11px;color:var(--muted);font-weight:500;letter-spacing:.5px}
-  .menu{display:flex;gap:32px;list-style:none}.menu a{font-weight:500;color:var(--text);transition:color .2s}
-  .menu a:hover{color:var(--accent)}
-  .btn{display:inline-block;padding:12px 24px;border-radius:8px;font-weight:600;cursor:pointer;border:none;transition:all .2s;font-size:15px}
-  .btn-primary{background:var(--accent);color:#fff}.btn-primary:hover{background:var(--accent-dark);transform:translateY(-2px)}
-  .btn-pdf{background:#dc2626;color:#fff;display:inline-flex;align-items:center;gap:10px;padding:14px 28px;font-size:16px;font-weight:700}
-  .btn-pdf:hover{background:#b91c1c;transform:translateY(-2px);box-shadow:0 8px 20px rgba(220,38,38,.3)}
-  .burger{display:none;background:none;border:none;cursor:pointer;flex-direction:column;gap:5px}.burger span{width:26px;height:3px;background:var(--navy);border-radius:2px}
-  .page-header{background:linear-gradient(135deg,var(--navy) 0%,var(--navy-light) 100%);color:#fff;padding:70px 0 60px}
-  .breadcrumb{font-size:14px;opacity:.7;margin-bottom:20px}.breadcrumb a{color:#fff;opacity:.8}
-  .page-header .tag{display:inline-block;background:var(--accent);color:#fff;padding:6px 14px;border-radius:4px;font-size:13px;font-weight:700;margin-bottom:16px;text-transform:uppercase;letter-spacing:1px}
-  .page-header h1{font-size:42px;font-weight:800;margin-bottom:14px;line-height:1.2}
-  .page-header .subtitle{font-size:18px;opacity:.85;max-width:800px}
-  .content{padding:70px 0}
-  .content-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:50px;align-items:start}
-  .description{background:#fff;padding:36px;border-radius:var(--radius);box-shadow:var(--shadow)}
-  .description h2{color:var(--navy);font-size:24px;margin-bottom:18px;font-weight:700}
-  .description p{color:var(--muted);font-size:16px;margin-bottom:14px}
-  .specs{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
-  .specs-title{background:var(--navy);color:#fff;padding:18px 24px;font-size:18px;font-weight:700}
-  .specs table{width:100%;border-collapse:collapse}
-  .specs th,.specs td{padding:14px 20px;text-align:left;font-size:14px;border-bottom:1px solid var(--border)}
-  .specs th{background:var(--soft);color:var(--navy);font-weight:600;width:60%}
-  .specs td{color:var(--text);font-weight:500}
-  .specs tr:last-child th,.specs tr:last-child td{border-bottom:none}
-  .specs tr:hover{background:var(--soft)}
-  .pdf-box{background:linear-gradient(135deg,#dc2626 0%,#991b1b 100%);color:#fff;padding:32px;border-radius:var(--radius);margin-top:30px;text-align:center}
-  .pdf-box .icon{font-size:48px;margin-bottom:12px}
-  .pdf-box h3{font-size:22px;margin-bottom:8px}
-  .pdf-box p{opacity:.9;margin-bottom:20px;font-size:15px}
-  .pdf-box .btn-pdf{background:#fff;color:#dc2626}
-  .pdf-box .btn-pdf:hover{background:#f5f5f5}
-  .cta-box{background:linear-gradient(135deg,var(--navy) 0%,var(--navy-light) 100%);color:#fff;padding:40px;border-radius:var(--radius);margin-top:30px;text-align:center}
-  .cta-box h3{font-size:22px;margin-bottom:10px}
-  .cta-box p{opacity:.85;margin-bottom:20px}
-  .cta-box .btn-outline{background:transparent;border:2px solid #fff;color:#fff}
-  .cta-box .btn-outline:hover{background:#fff;color:var(--navy)}
-  footer{background:var(--navy);color:rgba(255,255,255,.7);padding:50px 0 30px}
-  .footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px;margin-bottom:40px}
-  .footer-logo{color:#fff;font-size:18px;font-weight:800;margin-bottom:14px}
-  .footer-col h4{color:#fff;font-size:15px;margin-bottom:16px;text-transform:uppercase;letter-spacing:1px}
-  .footer-col ul{list-style:none}.footer-col li{margin-bottom:10px}.footer-col a:hover{color:var(--accent)}
-  .footer-bottom{padding-top:24px;border-top:1px solid rgba(255,255,255,.1);text-align:center;font-size:14px}
-  @media(max-width:900px){
-    .page-header h1{font-size:28px}.content-grid{grid-template-columns:1fr}
-    .description{padding:24px}.specs th,.specs td{padding:10px 14px;font-size:13px}
-    .menu{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;padding:20px;gap:16px;box-shadow:var(--shadow)}
-    .menu.open{display:flex}.burger{display:flex}.footer-grid{grid-template-columns:1fr}
-  }
-</style>
+  <meta charset="utf-8">
+  <meta name="keywords" content="вагон самосвал, железнодорожный, 34-9023">
+  <meta name="description" content="Вагон-самосвал для перевозки горной массы, модель 34-9023.">
+  <title>Вагон-самосвал 34-9023</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" type="text/css" href="../css/style.min.css">
+  <link rel="apple-touch-icon" sizes="180x180" href="../favicon/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../favicon/favicon-16x16.png">
+  <link rel="shortcut icon" href="../favicon/favicon.ico">
 </head>
-<body>
 
-<div class="top-bar">
-  <div class="container">
-    <span>📍 ЛНР, 291057, г. Луганск, кв. Солнечный, д. 22а</span>
-    <div>
-      <a href="tel:+79591223273">📞 +7 (959) 122-32-73</a> &nbsp;|&nbsp;
-      <a href="viber://chat?number=%2B79591223273">📱 Viber</a>
-    </div>
-  </div>
-</div>
-
-<header>
-  <div class="container nav">
-    <a href="index.html" class="logo">
-      <div class="logo-icon">🚂</div>
-      <div class="logo-text">ОКБ «Транспортёр»<small>Конструкторское бюро</small></div>
-    </a>
-    <ul class="menu" id="menu">
-      <li><a href="index.html">Главная</a></li>
-      <li><a href="projects.html">Проекты</a></li>
-      <li><a href="patents.html">Патенты</a></li>
-      <li><a href="jobs.html">Карьера</a></li>
-      <li><a href="news.html">Новости</a></li>
-      <li><a href="contacts.html">Контакты</a></li>
+<body class="site">
+  <header class="page-header">
+    <div class="page-header__wrapper">
+      <p class="bureau-name">Отдельное конструкторское бюро "Транспортёр"</p>
+      <div class="main-header">
+        <nav class="main-header__navigation">
+          <a class="main-header__logo" href="../index.html">
+            <img class="main-header__logo-img" src="../img/logo-black-300-42.png" width="300" height="42"
+              alt="Логотип ОКБ Транспортер"></a>
+          <div class="main-header__nav-wrapper main-header__nav-wrapper--closed main-header__nav-wrapper--nojs">
+            <button class="main-header__toggle" type="button"><span class="visually-hidden">Открыть меню</span></button>
+            <div class="site-list__nav-wrapper">
+              <ul class="site-list">
+                <li class="site-list__navigation-button site-list__link-none">
+                  <a class="site-list__link" href="../index.html">Главная</a>
+                </li>
+                <li class="site-list__navigation-button">
+                  <a class="site-list__link" href="../projects.html">Проекты</a>
+                </li>
+                <li class="site-list__navigation-button">
+                  <a class="site-list__link" href="../patents.html">Патенты</a>
+                </li>
+                <li class="site-list__navigation-button">
+                  <a class="site-list__link" href="../jobs.html">Карьера</a>
+                </li>
+                <li class="site-list__navigation-button">
+                  <a class="site-list__link" href="../сontacts.html">Контакты</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </nav>
+        <div class="container-phone">
+          <p class="container-phone__paragraph">ООО "ОКБ"Транспортёр"</p>
+          <p class="container-phone__paragraph">☎ XtelephoneX</p>
+          <p class="container-phone__paragraph">🖷 (0642) 41-32-42</p>
+        </div>
+      </div>
+  </header>
+  <main class="container-project site-content">
+    <h1 class="container-project__title">Вагон-самосвал модель 34-9023</h1>
+    <ul class="container-project__breadcrumbs breadcrumbs">
+      <li class="breadcrumbs__description">
+        <a class="breadcrumbs__link" href="../index.html">Главная</a>
+      </li>
+      <li class="breadcrumbs__description">
+        <a class="breadcrumbs__link" href="../projects.html#carrier-v">Проекты</a>
+      </li>
+      <li class="breadcrumbs__description breadcrumbs__description--active">Вагон-самосвал модель 34-9023</li>
     </ul>
-    <a href="contacts.html" class="btn btn-primary">Связаться</a>
-    <button class="burger" onclick="document.getElementById('menu').classList.toggle('open')">
-      <span></span><span></span><span></span>
-    </button>
-  </div>
-</header>
-
-<div class="page-header">
-  <div class="container">
-    <div class="breadcrumb">
-      <a href="index.html">Главная</a> → <a href="projects.html#carrier-v">Проекты</a> → Вагон-самосвал 34-9023
-    </div>
-    <span class="tag">Промышленный транспорт</span>
-    <h1>Вагон-самосвал модель 34-9023</h1>
-    <p class="subtitle">Для перевозки горной массы плотностью 1,75…4 т/м³ по промышленным железнодорожным путям горнорудных предприятий.</p>
-  </div>
-</div>
-
-<section class="content">
-  <div class="container">
-    <div class="content-grid">
-
-      <div>
-        <div class="description">
-          <h2>О проекте</h2>
-          <p>Вагон-самосвал предназначен для перевозки горной массы плотностью 1,75…4 т/м³ по промышленным железнодорожным путям горнорудных предприятий.</p>
-          <p>Конструкция рассчитана на прямое падение глыб массой до 3 тонн с высоты 3 метра. Оснащён усиленным рессорным комплектом для тяжёлых условий эксплуатации.</p>
-        </div>
-
-        <div class="pdf-box">
-          <div class="icon">📄</div>
-          <h3>Техническая документация</h3>
-          <p>Чертёж вагона-самосвала в формате PDF</p>
-          <a href="pdf/34-9023.pdf" target="_blank" class="btn btn-pdf">📥 Открыть чертёж (PDF)</a>
-        </div>
-
-        <div class="cta-box">
-          <h3>Нужен аналогичный вагон?</h3>
-          <p>Свяжитесь с нами для обсуждения заказа</p>
-          <a href="contacts.html" class="btn btn-outline">Обсудить проект →</a>
-        </div>
-      </div>
-
-      <div class="specs">
-        <div class="specs-title">📋 Технические характеристики</div>
-        <table>
-          <tr><th>Ширина колеи</th><td>1520 мм</td></tr>
-          <tr><th>Грузоподъёмность</th><td>150 т</td></tr>
-          <tr><th>Масса (тара)</th><td>70 т</td></tr>
-          <tr><th>Макс. нагрузка от колёсной пары</th><td>27,5 тс</td></tr>
-          <tr><th>Объём кузова по высоте борта</th><td>60 м³</td></tr>
-          <tr><th>Конструкционная скорость (пром. пути)</th><td>50 км/ч</td></tr>
-          <tr><th>Скорость на уклонах 40-60‰</th><td>20…30 км/ч</td></tr>
-          <tr><th>Скорость в порожнем состоянии</th><td>100 км/ч</td></tr>
-          <tr><th>Угол наклона кузова при разгрузке</th><td>45°</td></tr>
-          <tr><th>Мин. радиус проходимой кривой</th><td>80 м</td></tr>
-          <tr><th>Тележка двухосная</th><td>модель 18-100*</td></tr>
-        </table>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<footer>
-  <div class="container">
-    <div class="footer-grid">
-      <div>
-        <div class="footer-logo">🚂 ОКБ «Транспортёр»</div>
-        <p style="font-size:14px;max-width:400px">Специализированное конструкторское бюро по железнодорожным транспортёрам.</p>
-      </div>
-      <div class="footer-col">
-        <h4>Навигация</h4>
-        <ul>
-          <li><a href="index.html">Главная</a></li>
-          <li><a href="projects.html">Проекты</a></li>
-          <li><a href="patents.html">Патенты</a></li>
-          <li><a href="jobs.html">Карьера</a></li>
-          <li><a href="news.html">Новости</a></li>
+    <section class="project">
+      <h2 class="project__title">Вагон-самосвал модель 34-9023</h2>
+      <picture>
+        <source media="(min-width: 1200px)" srcset="../img/desktop/34-9023-640-314.jpg">
+        <source media="(min-width: 768px)" srcset="../img/tablet/34-9023-600-294.jpg">
+        <img class="project__img" src="../img/mini/34-9023-mini.jpg" alt="Изображение вагона 34-9023">
+      </picture>
+      <p class="project__paragraph">Предназначен для перевозки горной массы плотностью 1,75...4 т/м 3
+        по промышленным железнодорожным путям горнорудных предприятий.
+        Конструкция расчитана на прямое падение глыб массой до 3 тонн
+        с высоты 3 метра.</p>
+      <table class="project__table">
+        <caption class="project__caption">Технические характеристики</caption>
+        <tr class="project__tr">
+          <th class="project__th">Наименование параметра и размера</th>
+          <th class="project__th">Значение</th>
+        </tr>
+        <tr class="project__tr">
+          <td class="project__td">Ширина колеи, мм</td>
+          <td class="project__td">1520</td>
+        </tr>
+        <tr class="project__tr">
+          <td class="project__td">Грузоподъёмность, т</td>
+          <td class="project__td">144</td>
+        </tr>
+        <tr class="project__tr">
+          <td class="project__td">Масса (тара), т</td>
+          <td class="project__td">72</td>
+        </tr>
+        <tr class="project__tr">
+          <td class="project__td">Максимальная нагрузка от колесной пары на рельсы, тс</td>
+          <td class="project__td">27</td>
+        </tr>
+        <tr class="project__tr">
+          <td class="project__td">Минимальный радиус прохождения кривой, м</td>
+          <td class="project__td">60</td>
+        </tr>
+        <tr class="project__tr">
+          <td class="project__td">Объём кузова по высоте борта, м<sup>3</sup></td>
+          <td class="project__td">60</td>
+        </tr>
+        <tr class="project__tr">
+          <td class="project__td">Угол наклона кузова при разгрузке, град</td>
+          <td class="project__td">45</td>
+        </tr>
+        <tr class="project__tr">
+          <td class="project__td">База вагона, мм</td>
+          <td class="project__td">10400</td>
+        </tr>
+        <tr class="project__tr">
+          <td class="project__td">Длинная вагона по осям сцепления автосцепок, мм</td>
+          <td class="project__td">18400</td>
+        </tr>
+        <tr class="project__tr">
+          <td class="project__td">Количество осей, шт</td>
+          <td class="project__td">8</td>
+        </tr>
+        <tr class="project__tr">
+          <td class="project__td">Количество разгрузочных пневмоцилиндров, шт</td>
+          <td class="project__td">8</td>
+        </tr>
+        <tr class="project__tr">
+          <td class="project__td">Конструкционная скорость на путях промышленного транспорта, км/час</td>
+          <td class="project__td">70</td>
+        </tr>
+        <tr class="project__tr">
+          <td class="project__td">Конструкционная скорость на уклонах 40-60‰, км/час</td>
+          <td class="project__td">30</td>
+        </tr>
+        <tr class="project__tr">
+          <td class="project__td">Конструкционная скорость на путях общесетевого назначения в порожнем состоянии, км/час
+          </td>
+          <td class="project__td">100</td>
+        </tr>
+        <tr class="project__tr">
+          <td class="project__td">Габарит по ГОСТ 9238-83</td>
+          <td class="project__td">Тпр</td>
+        </tr>
+      </table>
+      <a class="button" href="../pdf/34-9023.pdf" target="_blank">Чертеж</a>
+    </section>
+  </main>
+  <footer class="main-footer">
+    <div class="main-footer__container">
+      <p class="main-footer__contacts">
+        ООО "ОКБ"Транспортёр"
+        <br> Адрес: г. Луганск, кв. Солнечный, д. 22 а
+        <br><a class="main-footer__clink-map" href="../сontacts.html">Как нас найти?</a>
+        <br> Тел./FAX: (0642) 41-32-42
+        <br> Тел./Viber: XtelephoneX
+      </p>
+      <div class="main-footer__social">
+        <ul class="main-footer__social-list">
+          <li class="main-footer__social-description">
+            <a class="main-footer__social-button" href="https://vk.com/public93279367" title="Вконтакте"
+              target="_blank">
+              <img class="main-footer__img-vk" src="../svg/vkontakte.svg" width="27" height="15" alt="Вконтакте">
+            </a>
+          </li>
         </ul>
       </div>
-      <div class="footer-col">
-        <h4>Контакты</h4>
-        <ul>
-          <li>ЛНР, 291057, г. Луганск, кв. Солнечный, 22а</li>
-          <li><a href="tel:+79591223273">+7 (959) 122-32-73</a></li>
-          <li><a href="mailto:okbtransporter@yandex.ru">okbtransporter@yandex.ru</a></li>
-          <li><a href="contacts.html">Как нас найти</a></li>
-        </ul>
-      </div>
+      <p class="main-footer__copyright">
+        © <time class="main-footer__time">2020</time> ООО"ОКБ"Транспортёр"
+      </p>
     </div>
-    <div class="footer-bottom">© 2026 ООО «ОКБ "Транспортёр"». Все права защищены.</div>
-  </div>
-</footer>
-
+  </footer>
+  <script src="../js/nav.js"></script>
 </body>
+
 </html>
