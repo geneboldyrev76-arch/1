@@ -1,114 +1,67 @@
 <!DOCTYPE html>
 <html lang="ru">
-
 <head>
-  <meta charset="utf-8">
-  <meta name="keywords" content="ООО ОКБ Транспортер, адрес, контакты">
-  <meta name="description" content="ООО ОКБ Транспортер, г. Луганск, кв. Солнечный, дом 22А. тел. (0642) 41-32-42">
-  <title>Контакты</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" type="text/css" href="css/style.min.css">
-  <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="favicon/favicon-16x16.png">
-  <link rel="shortcut icon" href="favicon/favicon.ico">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Контакты — ООО «ОКБ "Транспортёр"»</title>
+<meta name="description" content="Контакты конструкторского бюро ОКБ «Транспортёр». Адрес в Луганске (ЛНР), телефон, email. Директор — Болдырев Евгений Петрович.">
+<style>
+  :root{--navy:#0f2744;--navy-light:#1e3a5f;--accent:#ff6b35;--accent-dark:#e55a2b;--text:#1a1a1a;--muted:#5a6775;--bg:#ffffff;--soft:#f4f6f9;--border:#e2e8f0;--radius:10px;--shadow:0 8px 24px rgba(15,39,68,.08);}
+  *{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:var(--text);line-height:1.6;background:var(--bg)}
+  .container{max-width:1200px;margin:0 auto;padding:0 20px}a{color:inherit;text-decoration:none}
+  header{position:sticky;top:0;background:#fff;z-index:100;border-bottom:1px solid var(--border);box-shadow:0 2px 8px rgba(0,0,0,.04)}
+  .top-bar{background:var(--navy);color:#fff;font-size:14px;padding:8px 0}
+  .top-bar .container{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+  .top-bar a{color:#fff;opacity:.9}.top-bar a:hover{opacity:1;color:var(--accent)}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+  .logo{display:flex;align-items:center;gap:12px;font-weight:800;font-size:18px;color:var(--navy)}
+  .logo-icon{width:44px;height:44px;background:var(--navy);border-radius:8px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:22px}
+  .logo-text small{display:block;font-size:11px;color:var(--muted);font-weight:500;letter-spacing:.5px}
+  .menu{display:flex;gap:32px;list-style:none}.menu a{font-weight:500;color:var(--text);transition:color .2s;position:relative}
+  .menu a:hover{color:var(--accent)}.menu a::after{content:"";position:absolute;bottom:-6px;left:0;width:0;height:2px;background:var(--accent);transition:width .2s}
+  .menu a:hover::after{width:100%}
+  .btn{display:inline-block;padding:12px 24px;border-radius:8px;font-weight:600;cursor:pointer;border:none;transition:all .2s;font-size:15px}
+  .btn-primary{background:var(--accent);color:#fff}.btn-primary:hover{background:var(--accent-dark);transform:translateY(-2px);box-shadow:0 8px 20px rgba(255,107,53,.3)}
+  .burger{display:none;background:none;border:none;cursor:pointer;flex-direction:column;gap:5px}.burger span{width:26px;height:3px;background:var(--navy);border-radius:2px}
+  .page-header{background:linear-gradient(135deg,var(--navy) 0%,var(--navy-light) 100%);color:#fff;padding:70px 0 60px;text-align:center}
+  .page-header h1{font-size:48px;font-weight:800;margin-bottom:16px}
+  .page-header p{font-size:18px;opacity:.85;max-width:600px;margin:0 auto}
+  .breadcrumb{margin-top:20px;font-size:14px;opacity:.7}.breadcrumb a{color:#fff;opacity:.8}.breadcrumb a:hover{opacity:1;color:var(--accent)}
+  section{padding:80px 0}
+  .contacts-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+  .contact-card{background:#fff;padding:40px;border-radius:var(--radius);box-shadow:var(--shadow)}
+  .contact-card h2{color:var(--navy);font-size:28px;margin-bottom:8px}
+  .contact-card > p{color:var(--muted);margin-bottom:30px}
+  .contact-item{display:flex;gap:18px;padding:20px 0;border-bottom:1px solid var(--border)}.contact-item:last-child{border-bottom:none}
+  .contact-item .icon{width:48px;height:48px;background:var(--soft);border-radius:10px;display:flex;align-items:center;justify-content:center;color:var(--accent);font-size:22px;flex-shrink:0}
+  .contact-item strong{display:block;color:var(--navy);font-size:15px;margin-bottom:4px}.contact-item span,.contact-item a{color:var(--muted);font-size:15px}
+  .contact-item a:hover{color:var(--accent)}
+  .director-card{background:linear-gradient(135deg,var(--navy) 0%,var(--navy-light) 100%);color:#fff;padding:32px;border-radius:var(--radius);margin-bottom:24px}
+  .director-card .label{color:var(--accent);font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:1.5px;margin-bottom:10px}
+  .director-card .name{font-size:22px;font-weight:700;margin-bottom:4px}
+  .director-card .position{opacity:.8;font-size:15px}
+  .contact-form input,.contact-form textarea{width:100%;padding:13px 16px;border:1px solid var(--border);border-radius:8px;margin-bottom:14px;font-family:inherit;font-size:15px;transition:border .2s}
+  .contact-form input:focus,.contact-form textarea:focus{outline:none;border-color:var(--accent)}.contact-form textarea{resize:vertical;min-height:110px}
+  .map-section{background:var(--soft)}
+  .map-wrapper{background:#fff;padding:24px;border-radius:var(--radius);box-shadow:var(--shadow)}
+  .map-wrapper h3{color:var(--navy);font-size:24px;margin-bottom:20px;text-align:center}
+  .map-placeholder{background:linear-gradient(135deg,#e2e8f0 0%,#cbd5e1 100%);border-radius:8px;aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:16px;text-align:center;padding:20px}
+  footer{background:var(--navy);color:rgba(255,255,255,.7);padding:50px 0 30px}
+  .footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px;margin-bottom:40px}
+  .footer-logo{color:#fff;font-size:18px;font-weight:800;margin-bottom:14px}
+  .footer-col h4{color:#fff;font-size:15px;margin-bottom:16px;text-transform:uppercase;letter-spacing:1px}
+  .footer-col ul{list-style:none}.footer-col li{margin-bottom:10px}.footer-col a:hover{color:var(--accent)}
+  .footer-bottom{padding-top:24px;border-top:1px solid rgba(255,255,255,.1);text-align:center;font-size:14px}
+  @media(max-width:900px){
+    .page-header h1{font-size:32px}.contacts-grid{grid-template-columns:1fr}.contact-card{padding:28px}
+    .menu{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;padding:20px;gap:16px;box-shadow:var(--shadow)}
+    .menu.open{display:flex}.burger{display:flex}.footer-grid{grid-template-columns:1fr}
+  }
+</style>
 </head>
+<body>
 
-<body class="site">
-  <header class="page-header">
-    <div class="page-header__wrapper">
-      <p class="bureau-name">Отдельное конструкторское бюро "Транспортёр"</p>
-      <div class="main-header">
-        <nav class="main-header__navigation">
-          <a class="main-header__logo" href="index.html">
-            <img class="main-header__logo-img" src="img/logo-black-300-42.png" width="300" height="42"
-              alt="Логотип ОКБ Транспортер"></a>
-          <div class="main-header__nav-wrapper main-header__nav-wrapper--closed main-header__nav-wrapper--nojs">
-            <button class="main-header__toggle" type="button"><span class="visually-hidden">Открыть меню</span></button>
-            <div class="site-list__nav-wrapper">
-              <ul class="site-list">
-                <li class="site-list__navigation-button site-list__link-none">
-                  <a class="site-list__link" href="index.html">Главная</a>
-                </li>
-                <li class="site-list__navigation-button">
-                  <a class="site-list__link" href="projects.html">Проекты</a>
-                </li>
-                <li class="site-list__navigation-button">
-                  <a class="site-list__link" href="patents.html">Патенты</a>
-                </li>
-                <li class="site-list__navigation-button">
-                  <a class="site-list__link" href="jobs.html">Карьера</a>
-                </li>
-                <li class="site-list__navigation-button">
-                  <a class="site-list__link site-list__link-active">Контакты</a>
-                </li>
-              </ul>
-            </div>
-          </div>
-        </nav>
-        <div class="container-phone">
-          <p class="container-phone__paragraph">ООО "ОКБ"Транспортёр"</p>
-          <p class="container-phone__paragraph">☎ XtelephoneX</p>
-          <p class="container-phone__paragraph">🖷 (0642) 41-32-42</p>
-        </div>
-      </div>
-  </header>
-  <main class="container-сontacts site-content">
-    <h1 class="container-сontacts__title">Контакты</h1>
-    <ul class="container-сontacts__breadcrumbs breadcrumbs">
-      <li class="breadcrumbs__description">
-        <a class="breadcrumbs__link" href="index.html">Главная</a>
-      </li>
-      <li class="breadcrumbs__description breadcrumbs__description--active">Контакты</li>
-    </ul>
-    <div class="container-сontacts__container">
-      <div class="сontacts-OKB" itemscope itemtype="https://schema.org/Organization">
-        <p class="сontacts-OKB__paragraph" itemprop="name">Отдельное конструкторское бюро "Транспортер"</p>
-        <p class="сontacts-OKB__paragraph">Директор: Болдырев Евгений Петрович</p>
-        <p class="сontacts-OKB__paragraph" itemprop="address" itemscope itemtype="http://schema.org/PostalAddress"><span
-            itemprop="addressCountry">Украина</span>, <span itemprop="postalCode">91050</span>, г. <span
-            itemprop="addressLocality">Луганск</span>, <span itemprop="streetAddress">кв.Солнечный,
-            22А</span></p>
-        <p class="сontacts-OKB__paragraph">Тел./FAX: <span itemprop="faxNumber">(0642) 41-32-42</span></p>
-        <p class="сontacts-OKB__paragraph">Тел./Viber: <span itemprop="telephone">XtelephoneX</span></p>
-        <p class="сontacts-OKB__paragraph">E mail: <span itemprop="email">okbtransporter@yandex.ru</span></p>
-      </div>
-      <div class="сontacts-OKB-map clearfix">
-        <h2 class="visually-hidden">Карта</h2>
-        <div class="сontacts-OKB-map__container">
-          <iframe class="сontacts-OKB-map__iframe" src="https://yandex.ua/map-widget/v1/-/CGSl5TYo" width="560"
-            height="400" frameborder="1" allowfullscreen="true"></iframe>
-          <img class="сontacts-OKB-map__img" src="img/map-560-400.jpg" width="560" height="400"
-            alt="Офис компании по адресу г. Луганск, кв. Солнечный, дом 22А">
-        </div>
-      </div>
-    </div>
-  </main>
-  <footer class="main-footer">
-    <div class="main-footer__container">
-      <p class="main-footer__contacts">
-        ООО "ОКБ"Транспортёр"
-        <br> Адрес: г. Луганск, кв. Солнечный, д. 22 а
-        <br><a class="main-footer__clink-map" href="сontacts.html">Как нас найти?</a>
-        <br> Тел./FAX: (0642) 41-32-42
-        <br> Тел./Viber: XtelephoneX
-      </p>
-      <div class="main-footer__social">
-        <ul class="main-footer__social-list">
-          <li class="main-footer__social-description">
-            <a class="main-footer__social-button" href="https://vk.com/public93279367" title="Вконтакте"
-              target="_blank">
-              <img class="main-footer__img-vk" src="svg/vkontakte.svg" width="27" height="15" alt="Вконтакте">
-            </a>
-          </li>
-        </ul>
-      </div>
-      <p class="main-footer__copyright">
-        © <time class="main-footer__time">2020</time> ООО"ОКБ"Транспортёр"
-      </p>
-    </div>
-  </footer>
-  <script src="js/nav.js"></script>
-</body>
-
-</html>
+<div class="top-bar">
+  <div class="container">
+    <span>📍 ЛНР, 291057, г. Луганск, кв
